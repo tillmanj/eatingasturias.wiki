@@ -5,3 +5,4 @@ Occasionally on Windows, attempting to check in changes to github signed with a 
 ```
 gpg-agent --daemon
 ```
+*[source](https://stackoverflow.com/questions/46673717/gpg-cant-connect-to-the-agent-ipc-connect-call-failed)*
