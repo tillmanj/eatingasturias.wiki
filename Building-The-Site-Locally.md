@@ -34,7 +34,7 @@ $ git clone https://github.com/tillmanj/eatingasturias
 *see the Github docs for more on [cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)*
 
 ### Install/Update Plugins and Extensions
-Using *Bunndler* that we installed earlier, we add all the Ruby gem plugins necessary to run the site. This is the last step before the site can be run locally.
+Using *Bundler* that we installed earlier, we add all the Ruby gem plugins necessary to run the site. This is the last step before the site can be run locally.
 ```
 $ bundle install
 $ git add Gemfile Gemfile.lock
