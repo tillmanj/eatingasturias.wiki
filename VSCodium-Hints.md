@@ -8,3 +8,18 @@ gpg-agent --daemon
 ```
 
 *[source](https://stackoverflow.com/questions/46673717/gpg-cant-connect-to-the-agent-ipc-connect-call-failed)*
+
+# Git errors after updating GnuPG
+When you install a new version of gpg4win you might get one of the following errors:
+```
+error: cannot spawn C:\Program Files\GnuPG\bin: Permission denied
+```
+or
+```
+error: cannot spawn C:\Program Files\GnuPG\bin: Permission denied
+```
+The solution is to reinstall the gpg executable in git as follows:
+```bash
+git config --global gpg.program "/c/Program Files (x86)/GnuPG/bin/gpg.exe"
+```
+*[source](https://gist.github.com/BoGnY/f9b1be6393234537c3e247f33e74094a)*
