@@ -4,11 +4,11 @@ This is a collection of hints and reminders for dealing with small annoyances th
 If you want to have multiple environments for jekyll development (such as a local dev environment separate from your production environment) you can do that by abusing precedence in config files.
 
 By running:
-```
+```bash
 bundle exec jekyll s --config _config.yml,_config_dev.yml --watch --unpublished --incremental --livereload
 ```
 we can serve a site using two confog files. The second (_dev) overwrites the first and allows you to do things like this:
-```
+```yaml
 #
 # This file should NEVER be checked in to GitHub. It is full of secrets and lies
 #
