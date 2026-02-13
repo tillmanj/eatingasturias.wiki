@@ -8,4 +8,4 @@ Working in the open is the antithesis of a closed ecosystem[^1].
 # How Do I Participate?
 
 # Notes
-[^1]: https://www.financialexpress.com/business/brandwagon-walled-gardens-vs-open-internet-3583080/
+[^1]: See this article for an explanation of the terms: https://www.financialexpress.com/business/brandwagon-walled-gardens-vs-open-internet-3583080/
