@@ -21,3 +21,11 @@ environment: development
 sass:
   style: expanded
 ```
+
+# Updates
+I like to update my Jekyll install as often as I remember to, which works out to a couple times a month in practice.
+
+```bash
+bundle outdated
+bundle update
+```
