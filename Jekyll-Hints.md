@@ -27,5 +27,7 @@ I like to update my Jekyll install as often as I remember to, which works out to
 
 ```bash
 bundle outdated
+...
 bundle update
 ```
+Most of what you will see as output from `bundle outdated` are soft dependencies of things in `group :jekyll-plugins`. However, they are also enumerated in `group :ruby_gems` for checking against. You can run `bundle update --conservative --group ruby_gems` to see if any of them have updates that don't break dependencies in `jekyll_plugins` or elsewhere in the gemfile
