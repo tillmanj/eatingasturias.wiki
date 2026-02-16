@@ -117,3 +117,7 @@ And finally we edit the search form that handles the modal search interface. To 
   {%- endcase -%}
 </div>
 ```
+## Sources
+This feature was made with information from:
+- [Ben Oliver](https://www.bfoliver.com/2025/pagefind)
+- The new [Pagefind UI documentation](https://ui.pagefind.app/)
